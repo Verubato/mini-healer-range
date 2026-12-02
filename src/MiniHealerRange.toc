@@ -1,9 +1,9 @@
-## Interface: 120105, 120100, 16001, 50504, 40402, 38002, 38000, 30405, 20506, 11509
+## Interface: 120107, 120105, 120100, 16001, 50504, 40402, 38002, 38000, 30405, 20506, 11509
 ## Title: MiniHealerRange
 ## Notes: Shows a warning message when out of range of your healer.
 ## Category: Mini
 ## Author: Verz
-## Version: 1.5.7
+## Version: 1.5.8
 ## IconTexture: Interface\AddOns\MiniHealerRange\Icon.blp
 ## SavedVariables: MiniHealerRangeDB
 ## X-Curse-Project-ID: 1429245
